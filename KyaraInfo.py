@@ -114,7 +114,7 @@ def search_user(query):
         cur.execute("""
             SELECT * FROM users WHERE
             name LIKE %s
-            OR age LIKE %s
+            OR age::test LIKE %s
             OR hobby LIKE %s
             OR personality LIKE %s
             OR email LIKE %s
